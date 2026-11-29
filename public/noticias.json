@@ -1,5 +1,32 @@
 [
   {
+    "id": "1710743 at https://agenciabrasil.ebc.com.br",
+    "titulo": "Enade: universitários de 18 áreas da graduação fazem prova nesta tarde",
+    "link": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-11/enade-universitarios-de-18-areas-da-graduacao-fazem-prova-nesta-tarde",
+    "data": "2026-11-29T15:53:00.000Z",
+    "resumo": "Estudantes universitários concluintes e ingressantes de 18 cursos de bacharelado e superiores de tecnologia fazem, neste domingo (29), o Exame Naciona...",
+    "imagem": "https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/abr/assets/images/logo-agenciabrasil.svg",
+    "lido": false
+  },
+  {
+    "id": "1710736 at https://agenciabrasil.ebc.com.br",
+    "titulo": "Lula diz que continuará a investir em educação no quarto mandato ",
+    "link": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-11/lula-diz-que-continuara-investir-em-educacao-no-quarto-mandato",
+    "data": "2026-11-29T13:48:00.000Z",
+    "resumo": "O presidente Luiz Inácio Lula da Silva disse, neste domingo (29), que o quarto mandato presidencial será o “mandato de sua vida” com o objetivo de gar...",
+    "imagem": "https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/abr/assets/images/logo-agenciabrasil.svg",
+    "lido": false
+  },
+  {
+    "id": "1710735 at https://agenciabrasil.ebc.com.br",
+    "titulo": "Lula participa de corrida do MEC em Brasília",
+    "link": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-11/lula-participa-de-corrida-do-mec-em-brasilia",
+    "data": "2026-11-29T13:13:00.000Z",
+    "resumo": "O presidente Luiz Inácio Lula da Silva participou da Corrida e Caminhada MEC 2026, neste domingo (29), realizada na Esplanada dos Ministérios, em Bras...",
+    "imagem": "https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/abr/assets/images/logo-agenciabrasil.svg",
+    "lido": false
+  },
+  {
     "id": "1710635 at https://agenciabrasil.ebc.com.br",
     "titulo": "Enade 2026: concluintes devem preencher questionário antes das provas",
     "link": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-11/enade-2026-concluintes-devem-preencher-questionario-antes-das-provas",
@@ -59,33 +86,6 @@
     "link": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-11/stf-estados-e-municipios-sao-obrigados-pagar-piso-dos-professores",
     "data": "2026-11-26T21:22:00.000Z",
     "resumo": "O Supremo Tribunal Federal (STF) decidiu nesta quinta-feira (26) que os estados, municípios e Distrito Federal são obrigados a pagar o piso salarial n...",
-    "imagem": "https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/abr/assets/images/logo-agenciabrasil.svg",
-    "lido": false
-  },
-  {
-    "id": "1710322 at https://agenciabrasil.ebc.com.br",
-    "titulo": "Número de jovens de 18 a 24 anos na graduação bate recorde no país",
-    "link": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-11/numero-de-jovens-de-18-24-anos-na-graduacao-bate-recorde-no-pais",
-    "data": "2026-11-26T17:35:00.000Z",
-    "resumo": "Em 2025, o Brasil registrou o recorde de ter 29% dos jovens de 18 a 24 anos frequentando cursos da educação superior ou que já concluíram a graduação....",
-    "imagem": "https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/abr/assets/images/logo-agenciabrasil.svg",
-    "lido": false
-  },
-  {
-    "id": "1710211 at https://agenciabrasil.ebc.com.br",
-    "titulo": "Brasil atinge recorde de 10,6 milhões de matrículas no ensino superior",
-    "link": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-11/brasil-atinge-recorde-de-106-milhoes-de-matriculas-no-ensino-superior",
-    "data": "2026-11-26T13:34:00.000Z",
-    "resumo": "O Brasil alcançou 10,6 milhões de matrículas em cursos de graduação em 2025 – maior número já registrado pelo Ministério da Educação (MEC). Essa quant...",
-    "imagem": "https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/abr/assets/images/logo-agenciabrasil.svg",
-    "lido": false
-  },
-  {
-    "id": "1710187 at https://agenciabrasil.ebc.com.br",
-    "titulo": "Pesquisadoras recebem prêmio por inovações e valorizam trajetória ",
-    "link": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-11/pesquisadoras-recebem-premio-por-inovacoes-e-valorizam-percurso",
-    "data": "2026-11-26T00:03:00.000Z",
-    "resumo": "Atuar pela população da Amazônia foi um sonho de infância para a pesquisadora mineira Fabiane Almeida, de 43 anos. A bióloga foi uma das 10 vencedoras...",
     "imagem": "https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/abr/assets/images/logo-agenciabrasil.svg",
     "lido": false
   }
