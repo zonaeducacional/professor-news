@@ -1,5 +1,14 @@
 [
   {
+    "id": "1711469 at https://agenciabrasil.ebc.com.br",
+    "titulo": "Estudantes usam tecnologia para enfrentar problemas locais ",
+    "link": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-12/estudantes-usam-tecnologia-para-enfrentar-problemas-locais",
+    "data": "2026-12-06T14:33:00.000Z",
+    "resumo": "Redes públicas de ensino do Pará, da Bahia e do Piauí estão desenvolvendo estratégias para incorporar tecnologias digitais e inteligência artificial n...",
+    "imagem": "https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/abr/assets/images/logo-agenciabrasil.svg",
+    "lido": false
+  },
+  {
     "id": "1711405 at https://agenciabrasil.ebc.com.br",
     "titulo": "Políticas integradas são fundamentais para formar gestores escolares",
     "link": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-12/politicas-integradas-sao-fundamentais-para-formar-gestores-escolares",
@@ -77,15 +86,6 @@
     "link": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-11/fies-convoca-lista-de-espera-para-vagas-remanescentes-ate-esta-segunda",
     "data": "2026-11-30T16:49:00.000Z",
     "resumo": "A convocação da lista de espera para as vagas remanescentes do Fundo de Financiamento Estudantil (Fies) do segundo semestre de 2026 termina às 23h59 d...",
-    "imagem": "https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/abr/assets/images/logo-agenciabrasil.svg",
-    "lido": false
-  },
-  {
-    "id": "1710773 at https://agenciabrasil.ebc.com.br",
-    "titulo": "Pé-de-Meia: nascidos em novembro e dezembro recebem 8ª parcela",
-    "link": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-11/pe-de-meia-nascidos-em-novembro-e-dezembro-recebem-8a-parcela",
-    "data": "2026-11-30T13:21:00.000Z",
-    "resumo": "Os beneficiários do programa Pé-de-Meia de 2026 que nasceram nos meses de novembro e dezembro recebem nesta segunda-feira (30) mais uma parcela do inc...",
     "imagem": "https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/abr/assets/images/logo-agenciabrasil.svg",
     "lido": false
   }
