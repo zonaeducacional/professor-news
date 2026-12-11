@@ -1,5 +1,23 @@
 [
   {
+    "id": "1711979 at https://agenciabrasil.ebc.com.br",
+    "titulo": "Enade: 81% dos alunos de EAD e tecnológicos são 1º da família no curso",
+    "link": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-12/enade-81-dos-alunos-de-ead-e-tecnologicos-sao-1o-da-familia-no-curso",
+    "data": "2026-12-10T23:29:00.000Z",
+    "resumo": "No Brasil, 81% dos concluintes dos cursos tecnológicos e no ensino a distância (EAD) em 2025 são os primeiros da família a chegar ao ensino superior. ...",
+    "imagem": "https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/abr/assets/images/logo-agenciabrasil.svg",
+    "lido": false
+  },
+  {
+    "id": "1711930 at https://agenciabrasil.ebc.com.br",
+    "titulo": "MEC Livros libera retrospectiva para usuário rever leituras do ano",
+    "link": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-12/mec-livros-libera-retrospectiva-para-usuario-rever-leituras-do-ano",
+    "data": "2026-12-10T20:27:00.000Z",
+    "resumo": "Fim de ano é tempo de retrospectiva, de balanço dos principais acontecimentos, conquistas e aprendizados ao longo do ano. Aplicativos e plataformas di...",
+    "imagem": "https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/abr/assets/images/logo-agenciabrasil.svg",
+    "lido": false
+  },
+  {
     "id": "1711830 at https://agenciabrasil.ebc.com.br",
     "titulo": "MEC anuncia mais 13,5 mil vagas para professor e técnico de federais",
     "link": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-12/mec-anuncia-mais-135-mil-vagas-para-professor-e-tecnico-de-federais",
@@ -68,24 +86,6 @@
     "link": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-12/mec-lanca-curso-de-educacao-digital-para-alunos-da-ensino-basico",
     "data": "2026-12-03T16:12:00.000Z",
     "resumo": "Estudantes dos anos finais do ensino fundamental já podem se inscrever no Acampamídia, curso online de educação midiática, lançado na última terça-fei...",
-    "imagem": "https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/abr/assets/images/logo-agenciabrasil.svg",
-    "lido": false
-  },
-  {
-    "id": "1711011 at https://agenciabrasil.ebc.com.br",
-    "titulo": "IA: riscos ligados à privacidade lideram preocupações de brasileiros ",
-    "link": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-12/ia-riscos-ligados-privacidade-lideram-preocupacoes-de-brasileiros",
-    "data": "2026-12-02T19:02:00.000Z",
-    "resumo": "A coleta de dados pessoais sem controle é a preocupação em relação à inteligência artificial (IA) mais citada por brasileiros na segunda edição da pes...",
-    "imagem": "https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/abr/assets/images/logo-agenciabrasil.svg",
-    "lido": false
-  },
-  {
-    "id": "1710839 at https://agenciabrasil.ebc.com.br",
-    "titulo": "OPMbr 2026 premiará professores de Matemática com viagem a Xangai",
-    "link": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-11/opmbr-2026-premiara-professores-de-matematica-com-viagem-xangai",
-    "data": "2026-11-30T21:49:00.000Z",
-    "resumo": "Os 20 medalhistas de ouro da terceira Olimpíada de Professores de Matemática do Ensino Básico do Brasil (OPMbr]) serão anunciados no próximo domingo (...",
     "imagem": "https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/abr/assets/images/logo-agenciabrasil.svg",
     "lido": false
   }
