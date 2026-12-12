@@ -1,5 +1,32 @@
 [
   {
+    "id": "1712076 at https://agenciabrasil.ebc.com.br",
+    "titulo": "Presença de negros na pós-graduação chega a 35%; brancos são maioria",
+    "link": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-12/presenca-de-negros-na-pos-graduacao-chega-35-brancos-sao-maioria",
+    "data": "2026-12-11T22:04:00.000Z",
+    "resumo": "O primeiro Censo da Pós-Graduação, divulgado nesta sexta-feira (11), aponta que a participação de pessoas pretas e pardas no mestrado e no doutorado b...",
+    "imagem": "https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/abr/assets/images/logo-agenciabrasil.svg",
+    "lido": false
+  },
+  {
+    "id": "1712026 at https://agenciabrasil.ebc.com.br",
+    "titulo": "Pós-graduação brasileira quase triplica em pouco mais de duas décadas",
+    "link": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-12/pos-graduacao-brasileira-quase-triplica-em-pouco-mais-de-duas-decadas",
+    "data": "2026-12-11T17:44:00.000Z",
+    "resumo": "O Brasil quase triplicou o número de programas de pós-graduação em pouco mais de duas décadas. Em 2002, o país tinha 1.683 programas stricto sensu, qu...",
+    "imagem": "https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/abr/assets/images/logo-agenciabrasil.svg",
+    "lido": false
+  },
+  {
+    "id": "1711904 at https://agenciabrasil.ebc.com.br",
+    "titulo": "Censo: 54% dos alunos na pós-graduação são mulheres",
+    "link": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-12/censo-54-dos-alunos-na-pos-graduacao-sao-mulheres",
+    "data": "2026-12-11T13:31:00.000Z",
+    "resumo": "Na paisagem seca e típica da Caatinga, a geógrafa potiguar Larissa Queiroz, de 28 anos, enxerga luzes e rochas por onde passa. As pedras aparecem em f...",
+    "imagem": "https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/abr/assets/images/logo-agenciabrasil.svg",
+    "lido": false
+  },
+  {
     "id": "1711979 at https://agenciabrasil.ebc.com.br",
     "titulo": "Enade: 81% dos alunos de EAD e tecnológicos são 1º da família no curso",
     "link": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-12/enade-81-dos-alunos-de-ead-e-tecnologicos-sao-1o-da-familia-no-curso",
@@ -59,33 +86,6 @@
     "link": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-12/enamed-2026-resultados-individuais-serao-divulgados-nesta-sexta",
     "data": "2026-12-04T10:42:00.000Z",
     "resumo": "O Instituto Nacional de Estudos e Pesquisas Educacionais Anísio Teixeira (Inep) divulga, nesta sexta-feira (4), resultados individuais finais e o gaba...",
-    "imagem": "https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/abr/assets/images/logo-agenciabrasil.svg",
-    "lido": false
-  },
-  {
-    "id": "1711264 at https://agenciabrasil.ebc.com.br",
-    "titulo": "Professores fazem ato em Brasília contra redução de disciplinas",
-    "link": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-12/professores-fazem-ato-em-brasilia-contra-reducao-de-disciplinas",
-    "data": "2026-12-04T10:28:00.000Z",
-    "resumo": "O Conselho de Educação do Distrito Federal decidiu adiar a decisão sobre uma proposta da secretaria local de alteração de matrizes curriculares para o...",
-    "imagem": "https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/abr/assets/images/logo-agenciabrasil.svg",
-    "lido": false
-  },
-  {
-    "id": "1711198 at https://agenciabrasil.ebc.com.br",
-    "titulo": "Selo Alfabetização abre prazo para recurso contra nota preliminar",
-    "link": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-12/selo-alfabetizacao-abre-prazo-para-recurso-contra-nota-preliminar",
-    "data": "2026-12-03T18:23:00.000Z",
-    "resumo": "As secretarias municipais, estaduais e distrital de educação que discordarem do resultado preliminar da 3ª edição do Selo Nacional Compromisso com a A...",
-    "imagem": "https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/abr/assets/images/logo-agenciabrasil.svg",
-    "lido": false
-  },
-  {
-    "id": "1711182 at https://agenciabrasil.ebc.com.br",
-    "titulo": "MEC lança curso de educação digital para alunos do ensino básico",
-    "link": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-12/mec-lanca-curso-de-educacao-digital-para-alunos-da-ensino-basico",
-    "data": "2026-12-03T16:12:00.000Z",
-    "resumo": "Estudantes dos anos finais do ensino fundamental já podem se inscrever no Acampamídia, curso online de educação midiática, lançado na última terça-fei...",
     "imagem": "https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/abr/assets/images/logo-agenciabrasil.svg",
     "lido": false
   }
