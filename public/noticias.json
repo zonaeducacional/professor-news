@@ -1,5 +1,32 @@
 [
   {
+    "id": "1712568 at https://agenciabrasil.ebc.com.br",
+    "titulo": "Bolsistas do ProUni e cotistas lideram desempenho no Enamed 2026",
+    "link": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-12/bolsistas-do-prouni-e-cotistas-lideram-desempenho-no-enamed-2026",
+    "data": "2026-12-16T17:03:00.000Z",
+    "resumo": "Recém-formados em medicina que ingressaram no curso por meio de programas de ações afirmativas ou que receberam bolsas de estudo do Programa Universid...",
+    "imagem": "https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/abr/assets/images/logo-agenciabrasil.svg",
+    "lido": false
+  },
+  {
+    "id": "1712518 at https://agenciabrasil.ebc.com.br",
+    "titulo": "Um em cada 6 cursos de medicina tem conceito insatisfatório ",
+    "link": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-12/enamed-1-em-cada-6-cursos-de-medicina-tem-conceito-insatisfatorio",
+    "data": "2026-12-16T13:32:00.000Z",
+    "resumo": "Ao todo, 58 cursos de medicina tiveram conceitos insatisfatórios no Exame Nacional de Avaliação da Formação Médica (Enamed), informou o Ministério da ...",
+    "imagem": "https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/abr/assets/images/logo-agenciabrasil.svg",
+    "lido": false
+  },
+  {
+    "id": "1712517 at https://agenciabrasil.ebc.com.br",
+    "titulo": "Enamed: 49 cursos de medicina ficam com nota máxima no exame ",
+    "link": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-12/enamed-49-cursos-de-medicina-ficam-com-nota-maxima-no-exame",
+    "data": "2026-12-16T13:31:00.000Z",
+    "resumo": "O Ministério da Educação (MEC) informou, nesta quarta-feira (16), que 49 cursos de medicina no país tiveram nota máxima (5) no Exame Nacional de Avali...",
+    "imagem": "https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/abr/assets/images/logo-agenciabrasil.svg",
+    "lido": false
+  },
+  {
     "id": "1712429 at https://agenciabrasil.ebc.com.br",
     "titulo": "Resultado individual de exame para docentes será publicado nesta terça",
     "link": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-12/resultado-individual-de-exame-para-docentes-sera-publicado-nesta-terca",
@@ -59,33 +86,6 @@
     "link": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-12/presenca-de-negros-na-pos-graduacao-chega-35-brancos-sao-maioria",
     "data": "2026-12-11T22:04:00.000Z",
     "resumo": "O primeiro Censo da Pós-Graduação, divulgado nesta sexta-feira (11), aponta que a participação de pessoas pretas e pardas no mestrado e no doutorado b...",
-    "imagem": "https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/abr/assets/images/logo-agenciabrasil.svg",
-    "lido": false
-  },
-  {
-    "id": "1712026 at https://agenciabrasil.ebc.com.br",
-    "titulo": "Pós-graduação brasileira quase triplica em pouco mais de duas décadas",
-    "link": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-12/pos-graduacao-brasileira-quase-triplica-em-pouco-mais-de-duas-decadas",
-    "data": "2026-12-11T17:44:00.000Z",
-    "resumo": "O Brasil quase triplicou o número de programas de pós-graduação em pouco mais de duas décadas. Em 2002, o país tinha 1.683 programas stricto sensu, qu...",
-    "imagem": "https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/abr/assets/images/logo-agenciabrasil.svg",
-    "lido": false
-  },
-  {
-    "id": "1711904 at https://agenciabrasil.ebc.com.br",
-    "titulo": "Censo: 54% dos alunos na pós-graduação são mulheres",
-    "link": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-12/censo-54-dos-alunos-na-pos-graduacao-sao-mulheres",
-    "data": "2026-12-11T13:31:00.000Z",
-    "resumo": "Na paisagem seca e típica da Caatinga, a geógrafa potiguar Larissa Queiroz, de 28 anos, enxerga luzes e rochas por onde passa. As pedras aparecem em f...",
-    "imagem": "https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/abr/assets/images/logo-agenciabrasil.svg",
-    "lido": false
-  },
-  {
-    "id": "1711979 at https://agenciabrasil.ebc.com.br",
-    "titulo": "Enade: 81% dos alunos de EAD e tecnológicos são 1º da família no curso",
-    "link": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-12/enade-81-dos-alunos-de-ead-e-tecnologicos-sao-1o-da-familia-no-curso",
-    "data": "2026-12-10T23:29:00.000Z",
-    "resumo": "No Brasil, 81% dos concluintes dos cursos tecnológicos e no ensino a distância (EAD) em 2025 são os primeiros da família a chegar ao ensino superior. ...",
     "imagem": "https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/abr/assets/images/logo-agenciabrasil.svg",
     "lido": false
   }
