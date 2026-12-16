@@ -1,5 +1,23 @@
 [
   {
+    "id": "1712429 at https://agenciabrasil.ebc.com.br",
+    "titulo": "Resultado individual de exame para docentes será publicado nesta terça",
+    "link": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-12/resultado-individual-de-exame-para-docentes-sera-publicado-nesta-terca",
+    "data": "2026-12-15T14:04:00.000Z",
+    "resumo": "O Instituto Nacional de Estudos e Pesquisas Educacionais Anísio Teixeira (Inep) divulga nesta terça-feira (15) o resultado final da Prova Nacional Doc...",
+    "imagem": "https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/abr/assets/images/logo-agenciabrasil.svg",
+    "lido": false
+  },
+  {
+    "id": "1712426 at https://agenciabrasil.ebc.com.br",
+    "titulo": "Inep reaplica Enem a partir de hoje para quem perdeu provas regulares ",
+    "link": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-12/inep-reaplica-enem-partir-de-hoje-para-quem-perdeu-provas-regulares",
+    "data": "2026-12-15T13:51:00.000Z",
+    "resumo": "O Instituto Nacional de Estudos e Pesquisas Educacionais Anísio Teixeira (Inep) reaplica nesta terça (15) e quarta-feira (16) o Exame Nacional do Ensi...",
+    "imagem": "https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/abr/assets/images/logo-agenciabrasil.svg",
+    "lido": false
+  },
+  {
     "id": "1712339 at https://agenciabrasil.ebc.com.br",
     "titulo": "Enem 2026: saiba como consultar local de reaplicação de provas",
     "link": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-12/enem-2026-saiba-o-local-de-reaplicacao-das-provas-nesta-semana",
@@ -68,24 +86,6 @@
     "link": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-12/enade-81-dos-alunos-de-ead-e-tecnologicos-sao-1o-da-familia-no-curso",
     "data": "2026-12-10T23:29:00.000Z",
     "resumo": "No Brasil, 81% dos concluintes dos cursos tecnológicos e no ensino a distância (EAD) em 2025 são os primeiros da família a chegar ao ensino superior. ...",
-    "imagem": "https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/abr/assets/images/logo-agenciabrasil.svg",
-    "lido": false
-  },
-  {
-    "id": "1711930 at https://agenciabrasil.ebc.com.br",
-    "titulo": "MEC Livros libera retrospectiva para usuário rever leituras do ano",
-    "link": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-12/mec-livros-libera-retrospectiva-para-usuario-rever-leituras-do-ano",
-    "data": "2026-12-10T20:27:00.000Z",
-    "resumo": "Fim de ano é tempo de retrospectiva, de balanço dos principais acontecimentos, conquistas e aprendizados ao longo do ano. Aplicativos e plataformas di...",
-    "imagem": "https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/abr/assets/images/logo-agenciabrasil.svg",
-    "lido": false
-  },
-  {
-    "id": "1711830 at https://agenciabrasil.ebc.com.br",
-    "titulo": "MEC anuncia mais 13,5 mil vagas para professor e técnico de federais",
-    "link": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-12/mec-anuncia-mais-135-mil-vagas-para-professor-e-tecnico-de-federais",
-    "data": "2026-12-09T22:09:00.000Z",
-    "resumo": "O Ministério da Educação (MEC) anunciou a ampliação de 13.522 vagas no quadro de profissionais de universidades federais. O crescimento se dará a part...",
     "imagem": "https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/abr/assets/images/logo-agenciabrasil.svg",
     "lido": false
   }
