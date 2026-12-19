@@ -1,5 +1,14 @@
 [
   {
+    "id": "1712888 at https://agenciabrasil.ebc.com.br",
+    "titulo": "Caminhos da Reportagem mostra educação bilíngue na fronteira",
+    "link": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-12/caminhos-da-reportagem-mostra-educacao-bilingue-na-fronteira",
+    "data": "2026-12-19T14:06:00.000Z",
+    "resumo": "A TV Brasil exibe neste sábado (19) Oiapoque: educação bilíngue na fronteira, episódio inédito do Caminhos da Reportagem que mostra o lugar em que Bra...",
+    "imagem": "https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/abr/assets/images/logo-agenciabrasil.svg",
+    "lido": false
+  },
+  {
     "id": "1712934 at https://agenciabrasil.ebc.com.br",
     "titulo": "Inscrições para o Sisu 2027 estarão abertas de 19 a 23 de janeiro",
     "link": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-12/inscricoes-para-o-sisu-2027-estarao-abertas-de-19-23-de-janeiro",
@@ -77,15 +86,6 @@
     "link": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-12/enade-prazo-para-preencher-questionario-do-coordenador-termina-hoje",
     "data": "2026-12-14T14:37:00.000Z",
     "resumo": "Os coordenadores das graduações avaliadas no Exame Nacional de Desempenho dos Estudantes (Enade) de 2026 têm até as 23h59 desta segunda-feira (14), no...",
-    "imagem": "https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/abr/assets/images/logo-agenciabrasil.svg",
-    "lido": false
-  },
-  {
-    "id": "1712109 at https://agenciabrasil.ebc.com.br",
-    "titulo": "Doutor Cria quer ser professor e ajudar mais pessoas “das quebradas” ",
-    "link": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-12/doutor-cria-quer-ser-professor-e-ajudar-mais-pessoas-das-quebradas",
-    "data": "2026-12-14T09:00:00.000Z",
-    "resumo": "“Eu vou procurar, sei que vou encontrar / Você não bota uma fé, mas eu vou atrás / Da minha fórmula mágica da paz”. A música predileta do engenheiro f...",
     "imagem": "https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/abr/assets/images/logo-agenciabrasil.svg",
     "lido": false
   }
