@@ -1,5 +1,14 @@
 [
   {
+    "id": "1712999 at https://agenciabrasil.ebc.com.br",
+    "titulo": "Uso do termo “tia” cresce apesar de lei que reconhece professores",
+    "link": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-12/uso-do-termo-tia-cresce-apesar-de-lei-que-reconhece-professores",
+    "data": "2026-12-20T14:41:00.000Z",
+    "resumo": "Cheia de planos e empolgada com o primeiro emprego como professora da educação infantil, Maria* trocou o sorriso por uma expressão de decepção no prim...",
+    "imagem": "https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/abr/assets/images/logo-agenciabrasil.svg",
+    "lido": false
+  },
+  {
     "id": "1712888 at https://agenciabrasil.ebc.com.br",
     "titulo": "Caminhos da Reportagem mostra educação bilíngue na fronteira",
     "link": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-12/caminhos-da-reportagem-mostra-educacao-bilingue-na-fronteira",
@@ -77,15 +86,6 @@
     "link": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-12/bolsas-de-mestrado-e-doutorado-cresceram-quatro-vezes-desde-2002",
     "data": "2026-12-14T18:10:00.000Z",
     "resumo": "O total de bolsas de estudo da pós-graduação no Brasil cresceu 4,4 vezes em 23 anos, passando de 23,2 mil, em 2002, para 101,7 mil, no ano passado.\nDe...",
-    "imagem": "https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/abr/assets/images/logo-agenciabrasil.svg",
-    "lido": false
-  },
-  {
-    "id": "1712269 at https://agenciabrasil.ebc.com.br",
-    "titulo": "Enade: prazo para preencher questionário do coordenador termina hoje",
-    "link": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-12/enade-prazo-para-preencher-questionario-do-coordenador-termina-hoje",
-    "data": "2026-12-14T14:37:00.000Z",
-    "resumo": "Os coordenadores das graduações avaliadas no Exame Nacional de Desempenho dos Estudantes (Enade) de 2026 têm até as 23h59 desta segunda-feira (14), no...",
     "imagem": "https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/abr/assets/images/logo-agenciabrasil.svg",
     "lido": false
   }
