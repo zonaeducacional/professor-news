@@ -1,5 +1,14 @@
 [
   {
+    "id": "1713149 at https://agenciabrasil.ebc.com.br",
+    "titulo": "Brasileira se torna primeira mestra surdocega da América Latina",
+    "link": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-12/brasileira-se-torna-primeira-mestra-surdocega-da-america-latina",
+    "data": "2026-12-22T19:54:00.000Z",
+    "resumo": "O ano era 1992, a cidade era Itabuna, no sul da Bahia. Grávida de seis meses, Sandra Farias deu à luz duas meninas, Janinne e Jéssica. Em decorrência ...",
+    "imagem": "https://agenciabrasil.ebc.com.br/ebc.png?id=1713149&o=rss",
+    "lido": false
+  },
+  {
     "id": "1713066 at https://agenciabrasil.ebc.com.br",
     "titulo": "Inep divulga resultados individuais do Encceja 2026",
     "link": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-12/inep-divulga-resultados-individuais-do-encceja-2026",
@@ -77,15 +86,6 @@
     "link": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-12/resultado-individual-de-exame-para-docentes-sera-publicado-nesta-terca",
     "data": "2026-12-15T14:04:00.000Z",
     "resumo": "O Instituto Nacional de Estudos e Pesquisas Educacionais Anísio Teixeira (Inep) divulga nesta terça-feira (15) o resultado final da Prova Nacional Doc...",
-    "imagem": "https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/abr/assets/images/logo-agenciabrasil.svg",
-    "lido": false
-  },
-  {
-    "id": "1712426 at https://agenciabrasil.ebc.com.br",
-    "titulo": "Inep reaplica Enem a partir de hoje para quem perdeu provas regulares ",
-    "link": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-12/inep-reaplica-enem-partir-de-hoje-para-quem-perdeu-provas-regulares",
-    "data": "2026-12-15T13:51:00.000Z",
-    "resumo": "O Instituto Nacional de Estudos e Pesquisas Educacionais Anísio Teixeira (Inep) reaplica nesta terça (15) e quarta-feira (16) o Exame Nacional do Ensi...",
     "imagem": "https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/abr/assets/images/logo-agenciabrasil.svg",
     "lido": false
   }
