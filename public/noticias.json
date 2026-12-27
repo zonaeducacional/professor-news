@@ -1,5 +1,23 @@
 [
   {
+    "id": "1713484 at https://agenciabrasil.ebc.com.br",
+    "titulo": "Pesquisadores brasileiros propõem reconhecimento da ciência indígena",
+    "link": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-12/pesquisadores-brasileiros-propoem-reconhecimento-da-ciencia-indigena",
+    "data": "2026-12-27T20:49:00.000Z",
+    "resumo": "Um artigo publicado por um grupo de pesquisadores brasileiros defende que a ciência indígena seja reconhecida como um campo de conhecimento autônomo e...",
+    "imagem": "https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/abr/assets/images/logo-agenciabrasil.svg",
+    "lido": false
+  },
+  {
+    "id": "1713371 at https://agenciabrasil.ebc.com.br",
+    "titulo": "Economia Circular vai integrar currículos da Educação Profissional",
+    "link": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-12/economia-circular-vai-integrar-curriculos-da-educacao-profissional",
+    "data": "2026-12-27T17:57:00.000Z",
+    "resumo": "A Economia Circular, modelo de produção e consumo que busca manter em circulação materiais e recursos pelo maior tempo possível, vai integrar a base c...",
+    "imagem": "https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/abr/assets/images/logo-agenciabrasil.svg",
+    "lido": false
+  },
+  {
     "id": "1713149 at https://agenciabrasil.ebc.com.br",
     "titulo": "Brasileira se torna primeira mestra surdocega da América Latina",
     "link": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-12/brasileira-se-torna-primeira-mestra-surdocega-da-america-latina",
@@ -68,24 +86,6 @@
     "link": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-12/enamed-1-em-cada-6-cursos-de-medicina-tem-conceito-insatisfatorio",
     "data": "2026-12-16T13:32:00.000Z",
     "resumo": "Ao todo, 58 cursos de medicina tiveram conceitos insatisfatórios no Exame Nacional de Avaliação da Formação Médica (Enamed), informou o Ministério da ...",
-    "imagem": "https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/abr/assets/images/logo-agenciabrasil.svg",
-    "lido": false
-  },
-  {
-    "id": "1712517 at https://agenciabrasil.ebc.com.br",
-    "titulo": "Enamed: 49 cursos de medicina ficam com nota máxima no exame ",
-    "link": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-12/enamed-49-cursos-de-medicina-ficam-com-nota-maxima-no-exame",
-    "data": "2026-12-16T13:31:00.000Z",
-    "resumo": "O Ministério da Educação (MEC) informou, nesta quarta-feira (16), que 49 cursos de medicina no país tiveram nota máxima (5) no Exame Nacional de Avali...",
-    "imagem": "https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/abr/assets/images/logo-agenciabrasil.svg",
-    "lido": false
-  },
-  {
-    "id": "1712429 at https://agenciabrasil.ebc.com.br",
-    "titulo": "Resultado individual de exame para docentes será publicado nesta terça",
-    "link": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-12/resultado-individual-de-exame-para-docentes-sera-publicado-nesta-terca",
-    "data": "2026-12-15T14:04:00.000Z",
-    "resumo": "O Instituto Nacional de Estudos e Pesquisas Educacionais Anísio Teixeira (Inep) divulga nesta terça-feira (15) o resultado final da Prova Nacional Doc...",
     "imagem": "https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/abr/assets/images/logo-agenciabrasil.svg",
     "lido": false
   }
