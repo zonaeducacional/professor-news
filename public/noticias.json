@@ -1,5 +1,14 @@
 [
   {
+    "id": "1713659 at https://agenciabrasil.ebc.com.br",
+    "titulo": "Gabaritos da reaplicação do Enem estão disponíveis; veja como acessar",
+    "link": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-12/gabaritos-da-reaplicacao-do-enem-estao-disponiveis-veja-como-acessar",
+    "data": "2026-12-29T15:09:00.000Z",
+    "resumo": "Os gabaritos oficiais e os cadernos de questões da reaplicação do Exame Nacional do Ensino Médio (Enem) 2026 e da edição destinada às pessoas privadas...",
+    "imagem": "https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/abr/assets/images/logo-agenciabrasil.svg",
+    "lido": false
+  },
+  {
     "id": "1713484 at https://agenciabrasil.ebc.com.br",
     "titulo": "Pesquisadores brasileiros propõem reconhecimento da ciência indígena",
     "link": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-12/pesquisadores-brasileiros-propoem-reconhecimento-da-ciencia-indigena",
@@ -77,15 +86,6 @@
     "link": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-12/bolsistas-do-prouni-e-cotistas-lideram-desempenho-no-enamed-2026",
     "data": "2026-12-16T17:03:00.000Z",
     "resumo": "Recém-formados em medicina que ingressaram no curso por meio de programas de ações afirmativas ou que receberam bolsas de estudo do Programa Universid...",
-    "imagem": "https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/abr/assets/images/logo-agenciabrasil.svg",
-    "lido": false
-  },
-  {
-    "id": "1712518 at https://agenciabrasil.ebc.com.br",
-    "titulo": "Um em cada 6 cursos de medicina tem conceito insatisfatório ",
-    "link": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-12/enamed-1-em-cada-6-cursos-de-medicina-tem-conceito-insatisfatorio",
-    "data": "2026-12-16T13:32:00.000Z",
-    "resumo": "Ao todo, 58 cursos de medicina tiveram conceitos insatisfatórios no Exame Nacional de Avaliação da Formação Médica (Enamed), informou o Ministério da ...",
     "imagem": "https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/abr/assets/images/logo-agenciabrasil.svg",
     "lido": false
   }
